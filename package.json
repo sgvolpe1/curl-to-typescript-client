@@ -1,0 +1,21 @@
+{
+  "name": "curl-to-typescript-client",
+  "version": "1.0.0",
+  "description": "Convierte comandos curl en SDK TypeScript, tipos y cliente Axios",
+  "main": "dist/index.js",
+  "bin": {
+    "curl-to-ts": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "dev": "ts-node src/cli.ts"
+  },
+  "keywords": ["curl", "typescript", "axios", "api", "sdk"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0"
+  }
+}
