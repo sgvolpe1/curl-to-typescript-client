@@ -1,15 +1,15 @@
 # curl-to-typescript-client
 
-Convierte comandos curl en SDK TypeScript con cliente Axios.
+Converts curl commands into TypeScript SDK with Axios client.
 
-## Uso
+## Usage
 
 ```bash
 npx curl-to-typescript-client "curl https://api.example.com/users -H 'Authorization: Bearer token'"
 ```
 
 ```bash
-# Con archivo de salida
+# With output file
 npx curl-to-typescript-client "curl https://api.com/users" -o api-client.ts
 ```
 
